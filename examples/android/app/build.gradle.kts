@@ -119,9 +119,9 @@ dependencies {
 
     testImplementation("androidx.test:core:1.7.0")
     testImplementation("junit:junit:4.13.2")
-    testImplementation("org.robolectric:robolectric:4.18")
+    testImplementation("org.robolectric:robolectric:4.18.1")
     testImplementation(libs.coroutines.test)
-    testImplementation("com.google.dagger:hilt-android-testing:2.60.1")
+    testImplementation("com.google.dagger:hilt-android-testing:2.61")
     kspTest(libs.hilt.compiler)
 
     androidTestImplementation("androidx.test.ext:junit:1.3.0")
